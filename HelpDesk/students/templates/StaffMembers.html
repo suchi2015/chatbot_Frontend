@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <table border="1">
+        <tr>
+            <th>Staff Name</th>
+            <th>Subject</th>
+            <th>Qualification</th>
+            <th>experience</th>
+
+        </tr>
+        {% for staff in staff %}
+        <tr>
+            <td>{{staff.Name}}</td>
+            <td>{{staff.Subject}}</td>
+            <td>{{staff.Qualification}}</td>
+            <td>{{staff.experience}}</td>
+
+        </tr>
+          {% endfor %}
+    </table>
+</body>
+</html>

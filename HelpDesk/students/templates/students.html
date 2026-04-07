@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h2> Studnets Table</h2>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Standard</th>
+            <th>Marks</th>
+
+        </tr>
+        {% for student in students %}
+        <tr>
+            <td> {{student.name}}</td>
+            <td> {{student.standard}}</td>
+
+            <td> {{student.marks}}</td>
+        </tr>
+
+        {% endfor %}
+
+
+    </table>
+</body>
+
+</html>
